@@ -1,0 +1,22 @@
+# Jupyter
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+
+# Snowflake
+.snowflake/
+*.snow
+
+# Environment / secrets
+.env
+*.pem
+*.key
+credentials.json
+
+# OS artefacts
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
